@@ -1,0 +1,3 @@
+Image,Predicted_Class,Confidence,Low_Confidence_Flag
+frame1.jpg,paper,0.24,YES
+frame2.jpg,ewaste,0.47,YES
